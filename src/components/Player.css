@@ -1,0 +1,65 @@
+.player-container {
+  background-color: brown;
+  width: 100dvw;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  gap: 20dvh;
+  align-items: center;
+}
+#blue {
+  background-color: rgb(42, 77, 165);
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: row;
+  gap: 5rem;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+label svg {
+  font-size: 100px;
+}
+
+label {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* border: solid 2px black; */
+  border-radius: 10px;
+  cursor: pointer;
+  gap: 2rem;
+  box-shadow: rgba(0, 0, 0, 0.466) 0px 7px 35px;
+  transition: 0.4s;
+}
+
+label p {
+  font-weight: bold;
+}
+
+label:has(input:checked) {
+  box-shadow: rgba(0, 0, 0, 0.466) 0px 15px 35px;
+  transform: translateY(-20px);
+}
+
+label:hover {
+  box-shadow: rgba(0, 0, 0, 0.466) 0px 20px 35px;
+  transform: translateY(-20px);
+}
